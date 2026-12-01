@@ -59,8 +59,10 @@ The desktop app runs in the **system tray**, shows a **QR code** for pairing, an
 
 | Mac | Download | Notes |
 |-----|----------|--------|
-| **Apple Silicon** (M1/M2/M3/M4) | [RemoteTerminal-macOS-arm64.dmg](https://github.com/w3sourcecode/remote-terminal-app/releases/latest/download/RemoteTerminal-macOS-arm64.dmg) | Open DMG → drag to Applications |
-| **Intel** | [RemoteTerminal-macOS-x64.dmg](https://github.com/w3sourcecode/remote-terminal-app/releases/latest/download/RemoteTerminal-macOS-x64.dmg) | For Intel Macs |
+| **Apple Silicon** (M1/M2/M3/M4) | [RemoteTerminal-macOS-arm64.dmg](https://github.com/w3sourcecode/remote-terminal-app/releases/download/v1.1.22/RemoteTerminal-macOS-arm64.dmg) | Open DMG → drag to Applications |
+| **Intel** | [RemoteTerminal-macOS-x64.dmg](https://github.com/w3sourcecode/remote-terminal-app/releases/download/v1.1.22/RemoteTerminal-macOS-x64.dmg) | For Intel Macs |
+
+The macOS builds are from v1.1.22; the Windows and Linux downloads above are v1.1.23.
 
 First launch on unsigned Mac builds: right-click **Remote Terminal** → **Open**, or allow in **System Settings → Privacy & Security**.
 
